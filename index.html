@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carnal Studio | Tatuajes y perforaciones en Durango</title>
+<meta name="description" content="Estudio de tatuajes y perforaciones en el centro de Durango. Conoce a los tatuadores, sus estilos y pide tu cita por WhatsApp al 618 166 1290. Negrete 1006.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Carnal Studio | Tatuajes y perforaciones en Durango">
+<meta property="og:description" content="Negrete 1006, en el centro de Durango.">
+<meta property="og:image" content="assets/compartir.jpg">
+<meta property="og:locale" content="es_MX">
+<link rel="icon" href="assets/icono.png">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(assets/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--tinta:#0C0B0D;--papel:#fff;--calca:#4A2BC2;--calca2:#A996FF;--gris:#56525C;--out:cubic-bezier(.23,1,.32,1);--m:clamp(20px,4.6vw,76px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.55 Archivo,system-ui,sans-serif;color:var(--tinta);background:var(--papel);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,.n{font-stretch:125%;font-weight:750;line-height:1;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(34px,4.9vw,76px)}
+p{max-width:54ch;text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--calca);outline-offset:3px}
+.osc :focus-visible{outline-color:var(--calca2)}
+.salta{position:absolute;left:-999px}.salta:focus{left:12px;top:12px;z-index:99;background:#fff;padding:10px 16px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;background:var(--calca);color:#fff;font-weight:650;font-size:18px;text-decoration:none;border:0;border-radius:3px;cursor:pointer;font-family:inherit;transition:transform 160ms var(--out),background-color 160ms ease}
+.b:active{transform:scale(.97)}
+.l{font-weight:650;text-underline-offset:6px;text-decoration-thickness:2px;padding:12px 0;display:inline-block}
+@media(hover:hover) and (pointer:fine){.b:hover{background:#371CA0}.l:hover{color:var(--calca)}.osc .l:hover{color:var(--calca2)}}
+.osc{background:var(--tinta);color:#fff}
+.s{padding:clamp(76px,9vw,140px) var(--m)}
+
+header{position:sticky;top:0;z-index:20;background:#fff;height:64px;padding:0 var(--m);display:flex;align-items:center;gap:30px}
+header .mc{font-stretch:125%;font-weight:750;font-size:20px;letter-spacing:-.02em;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav{display:flex;gap:28px}nav a{text-decoration:none;font-weight:550;padding:10px 0}
+@media(hover:hover) and (pointer:fine){nav a:hover{color:var(--calca)}}
+header .b{min-height:44px;padding:0 20px;font-size:17px}
+
+/* portada */
+.port{display:grid;grid-template-columns:minmax(0,1fr) min(46vw,calc((100svh - 64px)*.86),1152px);min-height:calc(100svh - 64px)}
+.port .tx{padding:clamp(12px,2vh,36px) var(--m) clamp(24px,4vh,56px);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.logo{position:relative;width:min(100%,calc((100svh - 64px)*.56),640px);aspect-ratio:var(--r)}
+.logo i{position:absolute;inset:0;-webkit-mask:url(assets/logo.webp) center/contain no-repeat;mask:url(assets/logo.webp) center/contain no-repeat;background:var(--calca)}
+.logo i+i{background:var(--tinta);animation:entinta 2.6s cubic-bezier(.65,0,.35,1) .5s both}
+@keyframes entinta{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+h1{font-size:clamp(36px,4.1vw,68px)}
+.port p{margin-top:16px;font-size:19px;max-width:40ch}
+.bt{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;margin-top:20px}
+.port .eq{width:100%;height:100%;max-height:calc(100svh - 64px);min-height:100%;object-fit:cover;object-position:50% 78%}
+
+/* que hacen */
+.hacen p{font-stretch:112%;font-weight:600;font-size:clamp(27px,3.9vw,60px);line-height:1.16;letter-spacing:-.02em;max-width:24ch;text-wrap:balance}
+.hacen a{text-decoration-thickness:3px;text-underline-offset:.14em;text-decoration-color:var(--calca)}
+@media(hover:hover) and (pointer:fine){.hacen a:hover{color:var(--calca)}}
+
+/* tatuadores */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 40px}
+.chips button{font:600 16.5px Archivo;min-height:46px;padding:0 17px;background:transparent;color:#fff;border:1.5px solid #6d6876;border-radius:3px;cursor:pointer;transition:transform 160ms var(--out),background-color 160ms ease,color 160ms ease}
+.chips button:active{transform:scale(.97)}
+.chips button[aria-pressed=true]{background:#fff;color:var(--tinta);border-color:#fff}
+.art{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-rows:repeat(6,auto) 1fr;column-gap:clamp(28px,5vw,90px)}
+.art article{display:contents}
+.art .n{grid-column:1;font-family:inherit;font-size:clamp(29px,3.6vw,56px);text-align:left;background:none;border:0;color:#8f8a98;padding:12px 0;cursor:pointer;transition:color 180ms ease,opacity 180ms ease}
+.art .n small{display:block;font-stretch:100%;font-weight:450;font-size:17px;line-height:1.4;letter-spacing:0;margin-top:5px;color:#a7a2b0}
+.art .n[aria-expanded=true]{color:#fff}
+.art .n.no{opacity:.6}
+@media(hover:hover) and (pointer:fine){.art .n:hover{color:#fff}}
+.pan{grid-column:2;grid-row:1/-1;display:grid;grid-template-columns:1.35fr 1fr;gap:14px;align-items:start;align-content:start;grid-template-rows:auto 1fr}
+.pan[hidden]{display:none}
+.pan img{width:100%}
+.pan img:first-child{grid-row:span 2}
+.pan div{align-self:start}
+.pan .b{width:100%;padding:8px 14px;text-align:center;margin-bottom:4px}
+
+/* piercing */
+.pier{background:#24110A;color:#fff;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.pier>img{width:100%;height:100%;max-height:1625px;object-fit:cover}
+.pier>div{padding:clamp(56px,7vw,120px) var(--m) clamp(40px,5vw,80px) clamp(24px,5vw,84px);display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.pier p{margin-top:20px}
+.pier .dos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pier .b{margin-top:26px;background:#fff;color:var(--tinta)}
+@media(hover:hover) and (pointer:fine){.pier .b:hover{background:#e8dfff}}
+
+/* joyeria */
+.joy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,6vw,110px);align-items:center}
+.joy img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.joy p{margin:20px 0 10px}
+
+/* borrar */
+.borra{background:#ECEAF1}
+.borra h2{font-size:clamp(44px,9.4vw,168px);line-height:.95}
+.borra h2 span{display:block;color:transparent;background:linear-gradient(90deg,var(--calca) 0 100%);-webkit-background-clip:text;background-clip:text}
+.borra h2 b{font-weight:inherit;color:var(--calca)}
+.borra .x{opacity:.62}.borra .y{opacity:.3}.borra .z{opacity:.12}
+.borra div{display:flex;flex-wrap:wrap;gap:14px 48px;align-items:center;justify-content:space-between;margin-top:40px}
+
+/* cita */
+.cita{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.86fr);gap:clamp(32px,6vw,110px);align-items:start}
+form{display:grid;gap:24px;margin-top:34px}
+fieldset{border:0;padding:0;min-width:0}
+legend,.lab{font-weight:650;margin-bottom:10px;padding:0;display:block}
+.op{display:flex;flex-wrap:wrap;gap:9px}
+.op label{position:relative}
+.op input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.op span{display:flex;align-items:center;min-height:48px;padding:0 17px;border:1.5px solid #8a8592;border-radius:3px;font-weight:550;transition:transform 160ms var(--out),background-color 160ms ease,color 160ms ease}
+.op label:active span{transform:scale(.97)}
+.op input:checked+span{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.op input:focus-visible+span{outline:3px solid var(--calca);outline-offset:3px}
+.txt{width:100%;font:500 18px/1.4 Archivo;color:var(--tinta);background:#fff;border:1.5px solid #8a8592;border-radius:3px;padding:14px 16px;min-height:54px;resize:vertical}
+.txt::placeholder{color:#67626f}
+.hoja{position:sticky;top:96px;background:#F3EFFF;padding:clamp(26px,3vw,46px);min-height:420px;display:flex;flex-direction:column;gap:26px;justify-content:space-between;clip-path:polygon(0 0,100% 0,100% calc(100% - 44px),calc(100% - 44px) 100%,0 100%)}
+.hoja p{white-space:pre-line;font-weight:500;font-size:clamp(20px,1.7vw,25px);line-height:1.42;color:var(--calca);overflow-wrap:anywhere}
+.hoja .nota{font-size:16.5px;line-height:1.5;color:#46405a;font-weight:450;padding-right:36px}
+
+/* opiniones */
+.opi blockquote{margin:0}
+.opi .g p{font-stretch:112%;font-weight:600;font-size:clamp(28px,4.3vw,66px);line-height:1.1;letter-spacing:-.02em;max-width:20ch;text-wrap:balance}
+.opi footer{margin-top:16px;color:#b4afbd}
+.opi .d{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px clamp(28px,5vw,80px);margin-top:clamp(48px,6vw,90px);align-items:start}
+.opi .d p{font-size:21px;line-height:1.42}
+.opi .k{font-weight:600}
+
+/* llegar */
+.lleg{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:#BFE3E8}
+.lleg svg{width:100%;height:100%;min-height:420px;display:block}
+.lleg>div{padding:clamp(56px,7vw,110px) var(--m) clamp(56px,7vw,110px) clamp(24px,5vw,80px)}
+.lleg table{border-collapse:collapse;width:100%;max-width:420px;margin:24px 0}
+.lleg th,.lleg td{padding:7px 0;font-weight:500;text-align:left}.lleg td{text-align:right;font-variant-numeric:tabular-nums}
+.lleg .hoy *{font-weight:800}
+.lleg .est{font-weight:700;margin-top:22px}
+.lleg .b{background:var(--tinta)}
+@media(hover:hover) and (pointer:fine){.lleg .b:hover{background:#3a3640}}
+
+.pie{padding:56px var(--m);display:flex;flex-wrap:wrap;gap:30px 64px;align-items:center}
+.pie img{width:170px}
+.pie nav{display:flex;flex-wrap:wrap;gap:4px 26px}.pie nav a{text-decoration:underline;text-underline-offset:5px}
+
+@media(max-width:900px){
+ header nav{display:none}
+ .port,.art,.pier,.joy,.cita,.lleg{grid-template-columns:minmax(0,1fr)}
+ .port{min-height:0}
+ .port .tx{padding-bottom:36px}
+ .logo{width:min(78%,380px);margin:4px auto 0}
+ .port .eq{max-height:none;min-height:0;height:auto}
+ .art{grid-template-rows:none}
+ .pan{grid-column:1;grid-row:auto;padding:6px 0 30px}
+ .opi .d{grid-template-columns:1fr}
+ .hoja{position:static;min-height:300px}
+ .lleg svg{min-height:0;aspect-ratio:1.1}
+ .lleg>div{padding-left:var(--m)}
+ .pier>div{padding-left:var(--m)}
+}
+@media(max-width:480px){header{gap:10px}header .b{padding:0 15px;font-size:16px}.bt .b,form .b{width:100%}.pan .b{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.logo i+i{animation:none}*{transition-duration:1ms!important}}
+</style>
+</head>
+<body>
+<a class="salta" href="#tatuadores">Ir al contenido</a>
+<header>
+  <a class="mc" href="#top">Carnal Studio</a>
+  <nav aria-label="Secciones"><a href="#tatuadores">Tatuadores</a><a href="#piercing">Perforaciones</a><a href="#joyeria">Joyería</a><a href="#llegar">Cómo llegar</a></nav>
+  <a class="b" href="#cita">Pedir cita</a>
+</header>
+<main id="top">
+<section class="port">
+  <div class="tx">
+    <div class="logo" style="--r:1200/1097" role="img" aria-label="Logo de Carnal Studio, letras en forma de corazón"><i></i><i></i></div>
+    <div>
+      <h1>Lo piensas mucho.<br>Lo llevas siempre.</h1>
+      <p>Tatuajes y perforaciones en el centro de Durango.</p>
+      <div class="bt"><a class="b" href="#cita">Pedir cita</a><a class="l" href="#tatuadores">Ver a los tatuadores</a></div>
+    </div>
+  </div>
+  <img class="eq" src="assets/equipo.webp" width="1152" height="1536" alt="El equipo de Carnal Studio sentado en los escalones del patio, de noche" fetchpriority="high">
+</section>
+
+<section class="s hacen"><p>Aquí te puedes hacer <a href="#tatuadores">un tatuaje</a>, <a href="#piercing">una perforación</a>, cambiar <a href="#joyeria">la joyería</a> o <a href="#borrar">quitarte uno</a> que ya no quieres.</p></section>
+
+<section class="s osc" id="tatuadores">
+  <h2>¿Qué estilo traes en la cabeza?</h2>
+  <div class="chips" role="group" aria-label="Elegir estilo">
+    <button data-e="" aria-pressed="true">Todos</button><button data-e="lf" aria-pressed="false">Línea fina</button><button data-e="bo" aria-pressed="false">Botánico</button><button data-e="re" aria-pressed="false">Realismo</button><button data-e="bg" aria-pressed="false">Negro y grises</button><button data-e="bw" aria-pressed="false">Blackwork</button><button data-e="nt" aria-pressed="false">Neotradicional</button><button data-e="co" aria-pressed="false">Color</button><button data-e="nj" aria-pressed="false">Neojaponés</button><button data-e="cy" aria-pressed="false">Cybersigilism</button>
+  </div>
+  <div class="art">
+    <article data-s="lf bo"><button class="n" aria-expanded="true" aria-controls="p1">Karen Salazar<small>Línea fina y botánico</small></button>
+      <div class="pan" id="p1"><img src="assets/karen-1.webp" width="860" height="1146" alt="Tatuaje de mariposa con ramitas en el antebrazo"><img src="assets/karen-2.webp" width="860" height="1146" alt="Tatuaje de dos tulipanes morados en la muñeca"><div><a class="b" href="#cita" data-con="Karen Salazar">Cita con Karen</a><a class="l" target="_blank" rel="noopener" href="https://www.instagram.com/siete_pecas/">@siete_pecas</a></div></div></article>
+    <article data-s="re bg"><button class="n" aria-expanded="false" aria-controls="p2">Alan Itzcoatl<small>Realismo, negro y grises</small></button>
+      <div class="pan" id="p2" hidden><img src="assets/alan-1.webp" width="860" height="1147" loading="lazy" alt="Tatuaje realista en negro y grises de Vincent van Gogh con la noche estrellada"><img src="assets/alan-2.webp" width="860" height="1147" loading="lazy" alt="Tatuaje realista de un rostro con lágrimas"><div><a class="b" href="#cita" data-con="Alan Itzcoatl">Cita con Alan</a></div></div></article>
+    <article data-s="nt bg"><button class="n" aria-expanded="false" aria-controls="p3">Brandon Vázquez<small>Neotradicional, negro y grises</small></button>
+      <div class="pan" id="p3" hidden><img src="assets/brandon-1.webp" width="860" height="1147" loading="lazy" alt="Tatuaje neotradicional de una reina egipcia con un gato esfinge"><img src="assets/brandon-2.webp" width="860" height="1147" loading="lazy" alt="Tatuaje de máscara oni con flores rojas"><div><a class="b" href="#cita" data-con="Brandon Vázquez">Cita con Brandon</a><a class="l" target="_blank" rel="noopener" href="https://www.instagram.com/brandon.vazquezzz1/">@brandon.vazquezzz1</a></div></div></article>
+    <article data-s="lf co nj"><button class="n" aria-expanded="false" aria-controls="p4">Fer Ricartti<small>Línea fina, color y neojaponés</small></button>
+      <div class="pan" id="p4" hidden><img src="assets/fer-1.webp" width="860" height="1147" loading="lazy" alt="Tatuaje a color de una mujer que vierte agua sobre su vestido"><img src="assets/fer-2.webp" width="860" height="1147" loading="lazy" alt="Tatuaje de un lobo caricaturesco en el antebrazo"><div><a class="b" href="#cita" data-con="Fer Ricartti">Cita con Fer</a><a class="l" target="_blank" rel="noopener" href="https://www.instagram.com/fer.ricartti/">@fer.ricartti</a></div></div></article>
+    <article data-s="bw"><button class="n" aria-expanded="false" aria-controls="p5">Katana<small>Blackwork y suminagashi</small></button>
+      <div class="pan" id="p5" hidden><img src="assets/katana-1.webp" width="860" height="1147" loading="lazy" alt="Tatuaje negro y rojo de un demonio que sonríe, en el muslo"><img src="assets/katana-2.webp" width="860" height="1147" loading="lazy" alt="Tatuaje de tinta negra que fluye por el antebrazo, estilo suminagashi"><div><a class="b" href="#cita" data-con="Katana">Cita con Katana</a><a class="l" target="_blank" rel="noopener" href="https://www.instagram.com/katana_tatt00/">@katana_tatt00</a></div></div></article>
+    <article data-s="cy bw lf"><button class="n" aria-expanded="false" aria-controls="p6">Victoria Soler<small>Cybersigilism, blackwork y línea fina</small></button>
+      <div class="pan" id="p6" hidden><img src="assets/victoria-1.webp" width="860" height="1147" loading="lazy" alt="Tatuaje de líneas orgánicas que recorre el brazo y la mano"><img src="assets/victoria-2.webp" width="860" height="1147" loading="lazy" alt="Tatuaje de un ojo con líneas que se escurren por el antebrazo"><div><a class="b" href="#cita" data-con="Victoria Soler">Cita con Victoria</a><a class="l" target="_blank" rel="noopener" href="https://www.instagram.com/victoria.sol_tattoo/">@victoria.sol_tattoo</a></div></div></article>
+  </div>
+</section>
+
+<section class="pier" id="piercing">
+  <img src="assets/oreja-1.webp" width="1300" height="1625" loading="lazy" alt="Oreja con varias perforaciones y joyería dorada con cadenas">
+  <div class="osc" style="background:none">
+    <div><h2>La oreja completa, si quieres</h2>
+    <p>De las perforaciones se encarga Diego Palacios, el dueño del estudio. Puedes empezar con una sola o planear un proyecto de oreja con él.</p>
+    <a class="b" href="#cita" data-tipo="perforación">Cita para perforarme</a><br><a class="l" target="_blank" rel="noopener" href="https://www.instagram.com/diego_palacios1/">@diego_palacios1</a></div>
+    <div class="dos"><img src="assets/oreja-2.webp" width="800" height="1000" loading="lazy" alt="Perforaciones en el cartílago unidas por una cadena"><img src="assets/oreja-3.webp" width="800" height="1000" loading="lazy" alt="Oreja con cadena que baja desde la parte alta y una gota roja en el lóbulo"></div>
+  </div>
+</section>
+
+<section class="s joy" id="joyeria">
+  <div><h2>Un colibrí en el lóbulo</h2><p>En el estudio también venden la joyería y los productos para cuidar tu piercing. Han tenido piezas de oro de 14 y 18 quilates. Pregunta qué hay ahorita.</p><a class="l" data-wa="Hola, quiero saber qué joyería tienen para piercing." href="https://wa.me/526181661290">Preguntar por joyería</a></div>
+  <img src="assets/colibri.webp" width="1200" height="1500" loading="lazy" alt="Arete dorado en forma de colibrí, visto muy de cerca">
+</section>
+
+<section class="s borra" id="borrar">
+  <h2>Ya no lo <b>quiero</b> <span class="x" aria-hidden="true">quiero</span><span class="y" aria-hidden="true">quiero</span></h2>
+  <div><p>También hacen eliminación de tatuajes. Manda una foto del tuyo y pregunta cómo sería en tu caso.</p><a class="b" href="#cita" data-tipo="quitarme un tatuaje">Preguntar por el mío</a></div>
+</section>
+
+<section class="s cita" id="cita">
+  <div>
+    <h2>Cuéntales tu idea</h2>
+    <form id="f">
+      <fieldset><legend>Quiero</legend><div class="op"><label><input type="radio" name="q" value="un tatuaje" checked><span>Un tatuaje</span></label><label><input type="radio" name="q" value="una perforación"><span>Una perforación</span></label><label><input type="radio" name="q" value="quitarme un tatuaje"><span>Quitarme un tatuaje</span></label></div></fieldset>
+      <fieldset class="t"><legend>Con</legend><div class="op"><label><input type="radio" name="c" value="" checked><span>Quien me recomienden</span></label><label><input type="radio" name="c" value="Karen Salazar"><span>Karen</span></label><label><input type="radio" name="c" value="Alan Itzcoatl"><span>Alan</span></label><label><input type="radio" name="c" value="Brandon Vázquez"><span>Brandon</span></label><label><input type="radio" name="c" value="Fer Ricartti"><span>Fer</span></label><label><input type="radio" name="c" value="Katana"><span>Katana</span></label><label><input type="radio" name="c" value="Victoria Soler"><span>Victoria</span></label></div></fieldset>
+      <fieldset class="g"><legend>Tamaño</legend><div class="op"><label><input type="radio" name="g" value="chico, como una moneda" checked><span>Como una moneda</span></label><label><input type="radio" name="g" value="como la palma de la mano"><span>Como la palma</span></label><label><input type="radio" name="g" value="grande, medio brazo o más"><span>Medio brazo o más</span></label></div></fieldset>
+      <div><label class="lab" for="z">Parte del cuerpo</label><input class="txt" id="z" maxlength="40" autocomplete="off" placeholder="Antebrazo"></div>
+      <div><label class="lab" for="i">La idea</label><textarea class="txt" id="i" rows="3" maxlength="280" placeholder="Un tulipán con el nombre de mi abuela"></textarea></div>
+      <button class="b" type="submit">Mandar por WhatsApp</button>
+    </form>
+  </div>
+  <div class="hoja"><p id="msg" aria-live="off"></p><span class="nota">Así va a llegar tu mensaje. Se abre WhatsApp, agregas tus fotos de referencia y lo envías tú.</span></div>
+</section>
+
+<section class="s osc opi" id="opiniones">
+  <blockquote class="g"><p>“Me explicó todo y me hizo sentir cómoda y en confianza.”</p><footer>Marisol Rojas, sobre su perforación</footer></blockquote>
+  <div class="d">
+    <blockquote><p>“Te brinda mucha confianza porque cuidan mil la limpieza.”</p><footer>Ariadna Angon</footer></blockquote>
+    <blockquote><p>“Diego, quien las hace, está muy preparado y cuenta con la experiencia necesaria para perforarte.”</p><footer>Rosa Leon</footer></blockquote>
+    <p class="k">4.9 de 5 en Google, con 112 opiniones.</p>
+  </div>
+</section>
+
+<section class="lleg" id="llegar">
+  <svg viewBox="60 0 840 780" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Croquis: Carnal Studio está en Negrete, entre Independencia e Hidalgo, cerca del Museo de las Culturas y del templo de San Agustín">
+    <rect width="900" height="780" fill="#BFE3E8"/>
+    <g stroke="#fff" fill="none" stroke-linecap="square"><path d="M-40 452L940 372" stroke-width="58"/><path d="M190-40L292 820" stroke-width="44"/><path d="M592-40L724 820" stroke-width="44"/></g>
+    <g font-family="Archivo" font-weight="600" font-size="26" fill="#0C0B0D"><text transform="translate(385 429) rotate(-4.7)">Negrete</text><text transform="translate(200 128) rotate(83.2)">Independencia</text><text transform="translate(608 128) rotate(81.3)">Hidalgo</text></g>
+    <g font-family="Archivo" font-weight="550" font-size="25" fill="#1f444b"><text x="722" y="456"><tspan>Museo de</tspan><tspan x="722" dy="30">las Culturas</tspan></text><text x="446" y="640"><tspan>Templo de</tspan><tspan x="446" dy="27">San Agustín</tspan></text></g>
+    <path d="M322 398L318 296L424 288L430 389Z" fill="#4A2BC2"/>
+    <path d="M374 262C330 214 312 190 312 164C312 126 356 118 374 150C392 118 436 126 436 164C436 190 418 214 374 262Z" fill="#0C0B0D"/>
+    <text x="452" y="172" font-family="Archivo" font-weight="750" font-size="27" fill="#0C0B0D" style="font-stretch:125%"><tspan>Carnal</tspan><tspan x="452" dy="31">Studio</tspan></text>
+  </svg>
+  <div>
+    <h2>Negrete 1006</h2>
+    <p style="margin-top:16px">Zona Centro, entre Independencia e Hidalgo.</p>
+    <p class="est" id="est"></p>
+    <table><caption class="salta">Horario</caption><tbody id="hor"></tbody></table>
+    <a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=24.0253575,-104.6739848&destination_place_id=ChIJVxQNfJbJm4YR6VD-xn3cUvU">Abrir en Google Maps</a>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <img src="assets/logo.webp" width="1200" height="1097" loading="lazy" alt="Carnal Studio">
+  <div><p>Citas por WhatsApp: <a class="l" href="https://wa.me/526181661290">618 166 1290</a></p>
+  <nav aria-label="Redes"><a target="_blank" rel="noopener" href="https://www.instagram.com/carnalstudio/">Instagram</a><a target="_blank" rel="noopener" href="https://www.facebook.com/CarnalStudio">Facebook</a><a target="_blank" rel="noopener" href="https://www.instagram.com/renua_one/">Logo de @renua_one</a></nav></div>
+</footer>
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],WA='https://wa.me/526181661290?text=';
+$$('[data-wa]').forEach(a=>{a.href=WA+encodeURIComponent(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+
+// tatuadores
+const arts=$$('.art article'),movil=matchMedia('(max-width:900px)');
+const abre=(a,cierra)=>arts.forEach(x=>{const on=x===a&&!cierra;$('.n',x).setAttribute('aria-expanded',on);$('.pan',x).hidden=!on});
+arts.forEach(a=>$('.n',a).onclick=()=>{const ya=!$('.pan',a).hidden;abre(a,ya&&movil.matches);if(movil.matches&&!ya){const t=$('.n',a).getBoundingClientRect().top;if(t<64||t>innerHeight*.6)$('.n',a).scrollIntoView({block:'start'})}});
+$$('.chips button').forEach(b=>b.onclick=()=>{$$('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));const e=b.dataset.e,ok=arts.filter(a=>!e||a.dataset.s.split(' ').includes(e));arts.forEach(a=>$('.n',a).classList.toggle('no',!ok.includes(a)));if(!ok.includes(arts.find(a=>!$('.pan',a).hidden)))abre(ok[0])});
+addEventListener('load',()=>setTimeout(()=>$$('.pan img').forEach(i=>i.loading='eager'),1200));
+
+// cita
+const f=$('#f');
+const texto=()=>{const q=f.q.value,tat=q==='un tatuaje';$('.t').style.display=$('.g').style.display=tat?'':'none';
+ return ['Hola, quiero '+q+(tat&&f.c.value?' con '+f.c.value:'')+'.',tat&&'Tamaño: '+f.g.value,$('#z').value.trim()&&'En: '+$('#z').value.trim(),$('#i').value.trim()&&(tat?'Idea: ':'Detalles: ')+$('#i').value.trim(),q==='quitarme un tatuaje'?'Les mando una foto.':tat&&!f.c.value?'¿Con quién me recomiendan?':'¿Qué fechas tienen?'].filter(Boolean).join('\n')};
+const pinta=()=>$('#msg').textContent=texto();
+f.oninput=pinta;f.onsubmit=e=>{e.preventDefault();window.open(WA+encodeURIComponent(texto()),'_blank','noopener')};
+const marca=(n,v)=>{const r=$$('[name='+n+']',f).find(x=>x.value===v);if(r)r.checked=true;pinta()};
+$$('[data-con]').forEach(a=>a.addEventListener('click',()=>{marca('q','un tatuaje');marca('c',a.dataset.con)}));
+$$('[data-tipo]').forEach(a=>a.addEventListener('click',()=>marca('q',a.dataset.tipo==='perforación'?'una perforación':a.dataset.tipo)));
+pinta();
+
+// horario, desde domingo
+const H=[null,[12,20],[12,20],[12,20],[12,20],[12,20],[12,18]],D=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Monterrey',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const hoy=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),h=+p.hour+p.minute/60,t=H[hoy];
+$('#hor').innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr${i===hoy?' class="hoy"':''}><th scope="row">${D[i]}</th><td>${H[i]?'12 a '+(H[i][1]-12)+' p.m.':'Cerrado'}</td></tr>`).join('');
+$('#est').textContent=t&&h>=t[0]&&h<t[1]?'Abierto ahora, hasta las '+(t[1]-12)+' p.m.':t&&h<t[0]?'Hoy abre a las 12 p.m.':'Cerrado por ahora';
+})();
+</script>
+</body>
+</html>
